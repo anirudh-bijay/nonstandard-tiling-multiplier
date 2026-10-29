@@ -1,0 +1,14 @@
+# Vivado
+build/
+
+# Exclude all files and folders within folders for individual IPs
+# inside the ip folder
+ip/*/*
+# except the .xci file
+!ip/*/*.xci
+# and .coe files
+!ip/*/*.coe
+
+# Sigasi
+.sigasi/
+project.sigasi
